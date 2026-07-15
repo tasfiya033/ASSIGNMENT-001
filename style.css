@@ -191,3 +191,85 @@ body {
     transform: translateY(-8px);
     transition: .3s;
 }
+
+.pricing {
+    padding: 80px 70px;
+    text-align: center;
+
+}
+
+.pricing h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 50px;
+    font-size: 18px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.price-card {
+    width: 320px;
+    background: #b6b2b2;
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+    text-align: left;
+}
+
+.price-card h3 {
+    font-size: 24px;
+}
+
+.price-card h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.price-card ul li {
+    margin: 15px 0;
+}
+
+.price-card button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #3e5dcc;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.price-card button:hover {
+    background: #323a5a;
+}
+
+/* Featured Pro Card */
+
+.featured {
+    background: #031861;
+    color: white;
+    transform: scale(1.05);
+}
+
+.featured button {
+    background: white;
+    color: #0a0a0a;
+}
+
+.featured ul li {
+    color: white;
+}
