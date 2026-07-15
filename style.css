@@ -101,10 +101,6 @@ nav ul li a {
 }
 
 
-.pic-img-container {
-    flex: 1;
-}
-
 .pic-img-container img {
     width: auto;
 }
