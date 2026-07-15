@@ -102,7 +102,7 @@ nav ul li a {
 
 
 .pic-img-container {
-    flax: 2;
+    flex: 1;
 }
 
 .pic-img-container img {
@@ -272,4 +272,27 @@ body {
 
 .featured ul li {
     color: white;
+}
+
+.box {
+    width: 95%;
+    height: 350px;
+    margin: 80px auto;
+    border-radius: 12px;
+    background: #b6b2b2;
+
+}
+
+.box h2 {
+    font-size: 30px;
+    color: #000000;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.box p {
+    font-size: 20px;
+    color: #000000;
+    margin-bottom: 15px;
+    text-align: center;
 }
